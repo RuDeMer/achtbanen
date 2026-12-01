@@ -1,137 +1,136 @@
 {
  "uitleg": "Kwaliteit van de gegevens na de laatste run van scripts/haal_achtbanen.py. procent: van alle achtbanen; procentOpen: van de achtbanen die open zijn; vorige: procent van de run daarvoor.",
- "bijgewerkt": "2026-11-10",
- "totaal": 2120,
+ "bijgewerkt": "2026-12-01",
+ "totaal": 2132,
  "perStatus": {
-  "gesloten": 305,
-  "open": 1807,
-  "gepland": 8
+  "gesloten": 304,
+  "open": 1818,
+  "gepland": 10
  },
  "landen": 55,
- "parken": 657,
+ "parken": 659,
  "velden": {
   "foto": {
    "naam": "Foto",
-   "aantal": 1320,
+   "aantal": 1329,
    "procent": 62.3,
-   "procentOpen": 59.0,
+   "procentOpen": 59.2,
    "vorige": 62.3
   },
   "park": {
    "naam": "Park",
-   "aantal": 2056,
-   "procent": 97.0,
-   "procentOpen": 96.8,
+   "aantal": 2064,
+   "procent": 96.8,
+   "procentOpen": 96.6,
    "vorige": 97.0
   },
   "land": {
    "naam": "Land",
-   "aantal": 1968,
-   "procent": 92.8,
-   "procentOpen": 91.6,
+   "aantal": 1977,
+   "procent": 92.7,
+   "procentOpen": 91.5,
    "vorige": 92.8
   },
   "plek": {
    "naam": "Plek op de kaart",
-   "aantal": 1932,
-   "procent": 91.1,
-   "procentOpen": 92.9,
+   "aantal": 1445,
+   "procent": 67.8,
+   "procentOpen": 77.6,
    "vorige": 91.1
   },
   "geopend": {
    "naam": "Openingsjaar",
-   "aantal": 1242,
+   "aantal": 1249,
    "procent": 58.6,
-   "procentOpen": 51.8,
+   "procentOpen": 51.9,
    "vorige": 58.6
   },
   "type": {
    "naam": "Type (niet alleen 'Achtbaan')",
-   "aantal": 1283,
-   "procent": 60.5,
-   "procentOpen": 54.3,
+   "aantal": 1298,
+   "procent": 60.9,
+   "procentOpen": 54.8,
    "vorige": 60.5
   },
   "fabrikant": {
    "naam": "Fabrikant",
-   "aantal": 1240,
-   "procent": 58.5,
-   "procentOpen": 53.1,
+   "aantal": 1253,
+   "procent": 58.8,
+   "procentOpen": 53.4,
    "vorige": 58.5
   },
   "model": {
    "naam": "Model",
-   "aantal": 903,
-   "procent": 42.6,
-   "procentOpen": 38.7,
+   "aantal": 910,
+   "procent": 42.7,
+   "procentOpen": 38.8,
    "vorige": 42.6
   },
   "hoogte": {
    "naam": "Hoogte",
-   "aantal": 1126,
-   "procent": 53.1,
-   "procentOpen": 48.0,
+   "aantal": 1135,
+   "procent": 53.2,
+   "procentOpen": 48.2,
    "vorige": 53.1
   },
   "valhoogte": {
    "naam": "Valhoogte",
-   "aantal": 495,
+   "aantal": 497,
    "procent": 23.3,
-   "procentOpen": 21.1,
+   "procentOpen": 21.0,
    "vorige": 23.3
   },
   "lengte": {
    "naam": "Lengte",
-   "aantal": 1113,
-   "procent": 52.5,
-   "procentOpen": 47.6,
+   "aantal": 1123,
+   "procent": 52.7,
+   "procentOpen": 47.9,
    "vorige": 52.5
   },
   "snelheid": {
    "naam": "Topsnelheid",
-   "aantal": 1060,
-   "procent": 50.0,
-   "procentOpen": 45.9,
+   "aantal": 1070,
+   "procent": 50.2,
+   "procentOpen": 46.1,
    "vorige": 50.0
   },
   "inversies": {
    "naam": "Inversies",
-   "aantal": 1082,
+   "aantal": 1088,
    "procent": 51.0,
    "procentOpen": 45.9,
    "vorige": 51.0
   },
   "duur": {
    "naam": "Ritduur",
-   "aantal": 869,
+   "aantal": 875,
    "procent": 41.0,
    "procentOpen": 36.9,
    "vorige": 41.0
   }
  },
  "fotos": {
-  "liggend": 1205,
-  "tweedeKeus": 115,
+  "liggend": 1212,
+  "tweedeKeus": 117,
   "perBron": {
-   "p18": 794,
-   "categorie": 272,
-   "wikipedia": 93,
-   "zoeken": 20,
-   "vorige": 141
+   "p18": 798,
+   "categorie": 273,
+   "wikipedia": 100,
+   "zoeken": 19,
+   "vorige": 139
   }
  },
  "bronnen": {
-  "wd": 6168,
-  "wp:en": 6008,
-  "wp:de": 1467,
-  "wp:nl": 1356,
-  "osm": 868,
-  "plek": 7,
-  "park": 5
+  "wd": 6186,
+  "wp:en": 6082,
+  "wp:de": 1477,
+  "wp:nl": 1366,
+  "osm": 861,
+  "plek": 15,
+  "park": 3
  },
  "meldingen": [
   "OpenStreetMap was niet bereikbaar. De 759 achtbanen uit OpenStreetMap van de vorige keer zijn gebleven.",
-  "Zoeken naar foto's op Commons stopte na de tijdslimiet; 69 banen zonder foto komen de volgende keer aan de beurt.",
-  "12 banen liggen ver van de andere banen in hun park, of noemen een ander land. Misschien klopt het park niet, of de plek in Wikidata (vaak bij verhuisde banen)."
+  "7 banen liggen ver van de andere banen in hun park, of noemen een ander land. Misschien klopt het park niet, of de plek in Wikidata (vaak bij verhuisde banen)."
  ]
 }
